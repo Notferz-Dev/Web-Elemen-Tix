@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Elementix</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="javascript.js" defer></script>
+</head>
+<body class="contact-page">
+  <header class="site-header">
+    <button class="brand" data-page="home.html" type="button">
+      <img src="images/logo.png" alt="">
+      <span>ELEMENTIX</span>
+    </button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <button class="btnhome" data-page="home.html" type="button">Home</button>
+      <button class="btnabout" data-page="about.html" type="button">About</button>
+      <button class="btncontact" data-page="contact.html" type="button">Contact</button>
+    </nav>
+  </header>
+
+  <main class="web-page">
+    <section>
+      <div class="section-heading contact-heading">
+        <p class="eyebrow">Contact</p>
+        <h1>Send Us Your Feedback!</h1>
+        <p>Found a bug, got an idea, or want to share what you think? Tell us, every message helps make Elementix better.</p>
+      </div>
+      <form class="feedback-form" id="feedback-form">
+        <div class="form-fields">
+          <label>
+            Username / Full Name
+            <input type="text" name="name" placeholder="Your name or game username" required>
+          </label>
+          <label>
+            Email Address
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Feedback Type
+            <select name="type" required>
+              <option value="" selected disabled>Choose feedback type</option>
+              <option>Criticism</option>
+              <option>Suggestion</option>
+              <option>Bug Report</option>
+            </select>
+          </label>
+        </div>
+        <label class="message-field">
+          Message
+          <textarea name="message" placeholder="Write your message here..." required></textarea>
+        </label>
+        <aside class="developer-card">
+          <div class="developer-heading">
+            <h2>Developer Info</h2>
+            <img src="images/logo.png" alt="Elementix logo">
+          </div>
+          <div class="developer-info">
+            <dl>
+              <dt>Name</dt><dd>Azel</dd>
+              <dt>Class</dt><dd>X C PPLG</dd>
+              <dt>School</dt><dd>SMK Telkom Banjarbaru</dd>
+              <dt>Email</dt><dd><button class="developer-email" data-url="mailto:elementix@gmail.com" type="button">elementix@gmail.com</button></dd>
+            </dl>
+            <img class="developer-avatar" src="images/nigthwing.jpg" alt="Nightwing">
+          </div>
+        </aside>
+        <div class="submit-area">
+          <button class="button button-primary" type="submit">Send Feedback</button>
+          <span>All fields are required.</span>
+        </div>
+        <p class="feedback-status" id="feedback-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <button class="footer-brand" data-page="home.html" type="button">
+        <img src="images/logo.png" alt="">
+        <span>ELEMENTIX</span>
+      </button>
+      <div>
+        <h2>Quick Links</h2>
+        <button data-page="home.html" type="button">Home</button>
+        <button data-page="about.html" type="button">About</button>
+        <button data-page="contact.html" type="button">Contact</button>
+      </div>
+      <div>
+        <h2>Follow Us</h2>
+        <button data-url="https://wa.me/" type="button">WhatsApp</button>
+        <button data-url="https://instagram.com/" type="button">Instagram</button>
+        <button data-url="https://www.tiktok.com/" type="button">TikTok</button>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Elementix. All rights reserved to Azel.</p>
+  </footer>
+</body>
+</html>
